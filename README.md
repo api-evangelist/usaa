@@ -72,6 +72,10 @@ USAA (United Services Automobile Association) is a Fortune 100 financial service
 
 Everything profiled for USAA is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usaa/](https://apis.io/providers/usaa/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [USAA API](https://apis.io/apis/usaa/usaa-api/) — USAA does not publish a public developer portal or API specifications; API access is provided via third‑party aggregators such as Plaid and Mastercard Open…
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -87,7 +91,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Usaa Bank Account Structure](https://apis.io/json-structure/usaa/usaa-bank-account-structure/)
+- [USAA Bank Account Structure](https://apis.io/json-structure/usaa/usaa-bank-account-structure/)
 
 #### JSON-LD (1)
 
@@ -111,49 +115,50 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Usaa Authentication](https://apis.io/security/usaa/usaa-authentication/)
-- [Usaa Domain Security](https://apis.io/security/usaa/usaa-domain-security/)
-- [Usaa Vulnerability Disclosure](https://apis.io/security/usaa/usaa-vulnerability-disclosure/)
+- [USAA Authentication](https://apis.io/security/usaa/usaa-authentication/)
+- [USAA Domain Security](https://apis.io/security/usaa/usaa-domain-security/)
+- [USAA Vulnerability Disclosure](https://apis.io/security/usaa/usaa-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Usaa Plans Pricing](https://apis.io/plans/usaa/usaa-plans-pricing/)
+- [USAA Plans Pricing](https://apis.io/plans/usaa/usaa-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Usaa Rate Limits](https://apis.io/rate-limits/usaa/usaa-rate-limits/)
+- [USAA Rate Limits](https://apis.io/rate-limits/usaa/usaa-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Usaa Finops](https://apis.io/finops/usaa/usaa-finops/)
+- [USAA Finops](https://apis.io/finops/usaa/usaa-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.usaa.com)
-- [Documentation](https://www.financialdataexchange.org/FDX/FDX/News/Spotlights/Member%20Spotlight%20USAA.aspx)
+- [Documentation](https://developer.financialdataexchange.org/)
+- [Getting started](https://developer.financialdataexchange.org/setup-navigation)
 - [Security](https://www.usaa.com/.well-known/security.txt)
 - [GitHub](https://github.com/usaa)
 
 ## API Evangelist rating
 
-**Kin Score 17.1** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 17.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
-| Contract quality | 10.7 |
+| Contract quality | 12.7 |
 | Contract governance | 28.0 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 3.1** — human-only
 
@@ -178,6 +183,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 18.1** — Banking & Open Finance
 
